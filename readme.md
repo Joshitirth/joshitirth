@@ -26,11 +26,6 @@ A responsive Flask e-commerce website with product browsing, shopping cart, orde
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Joshitirth&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Joshitirth&layout=compact&theme=dark&hide_border=true)
-
 ## Connect
 
 I am continuously improving my projects and learning new technologies. Feel free to explore my repositories and share feedback.
